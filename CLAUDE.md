@@ -10,6 +10,8 @@ Bun + TypeScript + Playwright CLI. Opens payment sites in a persistent Chrome pr
 - `bun run typecheck` — `tsc --noEmit`
 - `bun run verify` — `check` + `typecheck`; this is what the pre-commit hook runs
 
+Runtime is Bun (`bun@1.4.2`); Node.js 26 LTS is pinned via `.nvmrc` and `engines.node` for tooling/Playwright compatibility.
+
 ## Layout
 
 - `src/index.ts` — entrypoint: load config, open browser, prepare each site
